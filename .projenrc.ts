@@ -2,7 +2,6 @@ import { GemeenteNijmegenCdkApp } from '@gemeentenijmegen/projen-project-type';
 const project = new GemeenteNijmegenCdkApp({
   cdkVersion: '2.1.0',
   defaultReleaseBranch: 'main',
-  devDeps: [],
   name: 'component-library-infra',
   projenrcTs: true,
   depsUpgradeOptions: {
@@ -14,7 +13,6 @@ const project = new GemeenteNijmegenCdkApp({
   deps: [
     '@gemeentenijmegen/projen-project-type',
     '@gemeentenijmegen/cross-region-parameters',
-    '@gemeentenijmegen/aws-constructs',
     '@gemeentenijmegen/utils',
     '@gemeentenijmegen/dnssec-record',
     '@types/aws-lambda',
