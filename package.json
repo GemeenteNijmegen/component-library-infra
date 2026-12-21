@@ -45,7 +45,7 @@
     "eslint-plugin-import": "^2.32.0",
     "jest": "^30",
     "jest-junit": "^17",
-    "projen": "0.105.41",
+    "projen": "0.105.42",
     "ts-jest": "^29",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.0"
@@ -57,7 +57,7 @@
     "@gemeentenijmegen/dnssec-record": "^0.0.51",
     "@gemeentenijmegen/projen-project-type": "^1.16.7",
     "@gemeentenijmegen/utils": "^0.0.38",
-    "@types/aws-lambda": "^8.10.165",
+    "@types/aws-lambda": "^8.10.166",
     "aws-cdk-lib": "^2.1.0",
     "constructs": "^10.5.1"
   },
