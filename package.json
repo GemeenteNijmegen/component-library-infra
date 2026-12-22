@@ -45,13 +45,13 @@
     "eslint-plugin-import": "^2.32.0",
     "jest": "^30",
     "jest-junit": "^17",
-    "projen": "0.105.42",
+    "projen": "0.105.43",
     "ts-jest": "^29",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.0"
   },
   "dependencies": {
-    "@aws-sdk/client-cloudfront": "^3.1194.0",
+    "@aws-sdk/client-cloudfront": "^3.1195.0",
     "@gemeentenijmegen/aws-constructs": "^0.0.58",
     "@gemeentenijmegen/cross-region-parameters": "^0.0.12",
     "@gemeentenijmegen/dnssec-record": "^0.0.51",
